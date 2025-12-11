@@ -1,0 +1,5 @@
+com\ordermanagement\product\service\ProductService.class
+com\ordermanagement\product\ProductServiceApplication.class
+com\ordermanagement\product\controller\ProductController.class
+com\ordermanagement\product\model\Product.class
+com\ordermanagement\product\repository\ProductRepository.class

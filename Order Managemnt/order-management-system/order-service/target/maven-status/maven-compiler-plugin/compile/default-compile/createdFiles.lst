@@ -1,0 +1,11 @@
+com\ordermanagement\order\model\Order.class
+com\ordermanagement\order\repository\OrderRepository.class
+com\ordermanagement\order\controller\OrderController.class
+com\ordermanagement\order\service\OrderService.class
+com\ordermanagement\order\controller\OrderRequest.class
+com\ordermanagement\order\OrderServiceApplication.class
+com\ordermanagement\order\client\ProductServiceClient$ProductResponse.class
+com\ordermanagement\order\dto\OrderEvent.class
+com\ordermanagement\order\config\RestTemplateConfig.class
+com\ordermanagement\order\client\ProductServiceClient.class
+com\ordermanagement\order\config\KafkaProducerConfig.class

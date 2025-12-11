@@ -1,0 +1,10 @@
+C:\Order Managemnt\order-management-system\order-service\src\main\java\com\ordermanagement\order\client\ProductServiceClient.java
+C:\Order Managemnt\order-management-system\order-service\src\main\java\com\ordermanagement\order\config\KafkaProducerConfig.java
+C:\Order Managemnt\order-management-system\order-service\src\main\java\com\ordermanagement\order\model\Order.java
+C:\Order Managemnt\order-management-system\order-service\src\main\java\com\ordermanagement\order\controller\OrderRequest.java
+C:\Order Managemnt\order-management-system\order-service\src\main\java\com\ordermanagement\order\OrderServiceApplication.java
+C:\Order Managemnt\order-management-system\order-service\src\main\java\com\ordermanagement\order\config\RestTemplateConfig.java
+C:\Order Managemnt\order-management-system\order-service\src\main\java\com\ordermanagement\order\controller\OrderController.java
+C:\Order Managemnt\order-management-system\order-service\src\main\java\com\ordermanagement\order\dto\OrderEvent.java
+C:\Order Managemnt\order-management-system\order-service\src\main\java\com\ordermanagement\order\repository\OrderRepository.java
+C:\Order Managemnt\order-management-system\order-service\src\main\java\com\ordermanagement\order\service\OrderService.java
